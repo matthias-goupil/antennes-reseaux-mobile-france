@@ -1,0 +1,31 @@
+type Antenne = {
+    code_op: number;
+    date_ouverturecommerciale_5g: string | null; // ISO date ou null
+    id_site_partage: number | null;
+    id_station_anfr: string;
+    insee_com: string;
+    insee_dep: string;
+    latitude: number;
+    longitude: number;
+    mes_4g_trim: number;
+    nom_com: string;
+    nom_dep: string;
+    nom_op: string;
+    nom_reg: string;
+    num_site: string;
+    site_2g: number;
+    site_3g: number;
+    site_4g: number;
+    site_5g: number;
+    site_5g_1800_m_hz: number;
+    site_5g_2100_m_hz: number;
+    site_5g_3500_m_hz: number;
+    site_5g_700_m_hz: number;
+    site_5g_800_m_hz: number;
+    site_DCC: number;
+    site_ZB: number;
+    site_capa_240mbps: number;
+    site_strategique: number;
+    x: number | string;
+    y: number | string;
+};

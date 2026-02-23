@@ -1,0 +1,37 @@
+from flask_sqlalchemy import SQLAlchemy
+
+db = SQLAlchemy()
+
+class Antenne(db.Model):
+    __tablename__ = "antennes"
+
+    id = db.Column(db.Integer, primary_key=True, autoincrement=True)
+    code_op = db.Column(db.Integer, nullable=False)
+    date_ouverturecommerciale_5g = db.Column(db.Date, nullable=True)
+    id_site_partage = db.Column(db.String(50), nullable=True)
+    id_station_anfr = db.Column(db.String(50), nullable=False)
+    insee_com = db.Column(db.String(10), nullable=False)
+    insee_dep = db.Column(db.String(10), nullable=False)
+    latitude = db.Column(db.Float, nullable=False)
+    longitude = db.Column(db.Float, nullable=False)
+    mes_4g_trim = db.Column(db.Integer, nullable=False)
+    nom_com = db.Column(db.String(100), nullable=False)
+    nom_dep = db.Column(db.String(100), nullable=False)
+    nom_op = db.Column(db.String(100), nullable=False)
+    nom_reg = db.Column(db.String(100), nullable=False)
+    num_site = db.Column(db.String(50), nullable=False)
+    site_2g = db.Column(db.Integer, nullable=False)
+    site_3g = db.Column(db.Integer, nullable=False)
+    site_4g = db.Column(db.Integer, nullable=False)
+    site_5g = db.Column(db.Integer, nullable=False)
+    site_5g_1800_m_hz = db.Column(db.Integer, nullable=False)
+    site_5g_2100_m_hz = db.Column(db.Integer, nullable=False)
+    site_5g_3500_m_hz = db.Column(db.Integer, nullable=False)
+    site_5g_700_m_hz = db.Column(db.Integer, nullable=False)
+    site_5g_800_m_hz = db.Column(db.Integer, nullable=False)
+    site_DCC = db.Column(db.Integer, nullable=False)
+    site_ZB = db.Column(db.Integer, nullable=False)
+    site_capa_240mbps = db.Column(db.Integer, nullable=False)
+    site_strategique = db.Column(db.Integer, nullable=False)
+    x = db.Column(db.String(50), nullable=True)
+    y = db.Column(db.String(50), nullable=True)
